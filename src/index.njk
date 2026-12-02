@@ -41,8 +41,8 @@ title: Digital design, new narratives & creative tech
   <div class="sec-title"><h2>Projects</h2><a class="caps" href="/projects/">All projects →</a></div>
   <div class="clip">
     <div class="projects">
-      {%- for p in collections.projects | limit(4) %}
-      {{ m.projectCard(p, loop.index0) }}
+      {%- for slug in site.homeProjects %}{% set i = loop.index0 %}{% for p in collections.projects %}{% if p.fileSlug == slug %}
+      {{ m.projectCard(p, i) }}{% endif %}{% endfor %}
       {%- endfor %}
     </div>
   </div>

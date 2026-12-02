@@ -70,5 +70,11 @@
     ]
   },
   "contact": "carlesora at proton dot me",
-  "noindex": true
+  "noindex": true,
+  "homeProjects": [
+    "ai-music",
+    "congres-videojocs-indie",
+    "cupra-gamified-car",
+    "magia-per-a-pixeloscopi"
+  ]
 }

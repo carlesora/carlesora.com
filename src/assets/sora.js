@@ -31,8 +31,8 @@ if(sections.length){
 }
 
 // Project grids: on every visit show only half of the project images, picked at random.
-// The others fall back to the line drawing underneath.
-const cardImgs=[...document.querySelectorAll('.project .ph img')];
+// The others fall back to the line drawing underneath. The home page's chosen projects always keep their image.
+const cardImgs=[...document.querySelectorAll('.project .ph img')].filter(img=>!img.closest('#projects'));
 for(let i=cardImgs.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[cardImgs[i],cardImgs[j]]=[cardImgs[j],cardImgs[i]]}
 cardImgs.slice(0,Math.floor(cardImgs.length/2)).forEach(img=>{img.hidden=true;img.removeAttribute('src')});
 
