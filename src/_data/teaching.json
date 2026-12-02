@@ -2,7 +2,7 @@
   "intro": "I gave my first –reckless– lecture in an official undergraduate programme in 2002, when I was only 22. Since then, I have taught in several programmes and universities in Catalonia.",
   "current": [
     {
-      "role": "Director and Associate Professor",
+      "role": "Associate Professor and Former Director",
       "where": "CITM – Center for Image and Multimedia Technologies, UPC",
       "url": "https://www.citm.upc.edu/"
     },
@@ -38,24 +38,20 @@
   ],
   "lines": [
     {
-      "title": "Interactive and immersive documentary",
+      "title": "New digital narratives and social impact: i-docs, XR non-fiction",
       "text": "Web documentary, i-docs and VR/XR non-fiction: new formats, interaction and social impact."
     },
     {
       "title": "Digital temporalities",
-      "text": "The philosophy and sociology of time in interactive audiovisual works and digital art."
+      "text": "The philosophy and sociology of time in the digital society, interactive media, art and time perception."
     },
     {
       "title": "Creative technologies and AI",
-      "text": "Artificial intelligence and real-time technologies in music, film editing and artistic creation."
+      "text": "Artificial intelligence, creativity, artistic creation and society."
     },
     {
       "title": "Games and playful design",
-      "text": "Indie video games, gamification and play as a tool for cities, education and culture."
-    },
-    {
-      "title": "Ethics of interaction design",
-      "text": "User-centred design, engagement and the ethics of mobile applications."
+      "text": "Experimental interactive and playful experiences as practice for education and culture interrogations."
     },
     {
       "title": "Digital culture and heritage",
@@ -63,6 +59,26 @@
     }
   ],
   "courses": [
+    {
+      "name": "Digital Culture, Ethics and Society",
+      "programme": "BS in Digital Design and Multimedia Technologies, CITM-UPC",
+      "years": "2024–"
+    },
+    {
+      "name": "Coding for Design and the Arts",
+      "programme": "BA in Design, Animation and Digital Arts, CITM-UPC",
+      "years": "2023"
+    },
+    {
+      "name": "Interactive Applications",
+      "programme": "BA in Design, Animation and Digital Arts, CITM-UPC",
+      "years": "2020–"
+    },
+    {
+      "name": "Visual Culture",
+      "programme": "BS in Multimedia, CITM-UPC",
+      "years": "2020–2023"
+    },
     {
       "name": "Seminar on Virtual Reality in Theatre",
       "programme": "Postgraduate in Staging and Digital Technology, Institut del Teatre",
@@ -182,6 +198,11 @@
     }
   ],
   "past": [
+    {
+      "role": "Director",
+      "where": "Centre de la Imatge i la Tecnologia Multimèdia (CITM), Universitat Politècnica de Catalunya",
+      "years": "2020–2026"
+    },
     {
       "role": "Vice-Dean (Academic Coordinator) of the BA Audiovisual Communication, Faculty of Communication",
       "where": "Universitat Pompeu Fabra",

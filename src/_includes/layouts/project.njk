@@ -21,12 +21,25 @@ navKey: projects
   </dl>
 </div>
 
-{% if cover %}<figure class="p-cover"><img src="{{ cover }}" alt="{{ title | striptags }}"></figure>{% endif %}
+{#- coverFit: contain → show the whole image (e.g. a book cover) instead of filling the frame #}
+{% if cover %}<figure class="p-cover{% if coverFit == 'contain' %} contain{% endif %}"><img src="{{ cover }}" alt="{{ title | striptags }}"></figure>{% endif %}
 
 <div class="p-body">
   <h2>Overview</h2>
   <div class="prose">{{ content | safe }}</div>
 </div>
+
+{#- Optional highlighted output (framework, toolkit, report…): output: { title, text, url, label } #}
+{% if output %}
+<div class="p-body p-output">
+  <h2>Output</h2>
+  <div class="output-card">
+    <h3>{{ output.title | safe }}</h3>
+    {% if output.text %}<p>{{ output.text | safe }}</p>{% endif %}
+    {% if output.url %}<a class="btn caps" href="{{ output.url }}">{{ output.label or "Download" }} ↓</a>{% endif %}
+  </div>
+</div>
+{% endif %}
 
 {% if gallery and gallery.length %}
 <div class="clip">
@@ -41,7 +54,9 @@ navKey: projects
 {% if video %}
 <div class="video">
   {%- if video.vimeo %}
-  <iframe src="https://player.vimeo.com/video/{{ video.vimeo }}?dnt=1" title="{{ title | striptags }} – video" allow="fullscreen; picture-in-picture" loading="lazy"></iframe>
+  <iframe src="https://player.vimeo.com/video/{{ video.vimeo }}?dnt=1{% if video.h %}&amp;h={{ video.h }}{% endif %}" title="{{ title | striptags }} – video" allow="fullscreen; picture-in-picture" loading="lazy"></iframe>
+  {%- elif video.cat3 %}
+  <iframe src="https://www.3cat.cat/3cat/video/{{ video.cat3 }}/embed/" title="{{ title | striptags }} – video" allow="fullscreen; autoplay; encrypted-media" allowfullscreen scrolling="no" loading="lazy"></iframe>
   {%- elif video.youtube %}
   <iframe src="https://www.youtube-nocookie.com/embed/{{ video.youtube }}" title="{{ title | striptags }} – video" allow="fullscreen; picture-in-picture" loading="lazy"></iframe>
   {%- endif %}

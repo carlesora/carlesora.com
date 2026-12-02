@@ -10,6 +10,9 @@ facts:
 credits:
   - { role: "Direction, creative coding & performance", name: Carles Sora }
   - { role: Original score and drawings, name: Núria Palau }
+links:
+  - { label: "More photos (Flickr)", url: "https://www.flickr.com/photos/milcolors/with/5154947606" }
+video: { vimeo: "3142504" }
 ---
 An interactive live video performance that uses cardboard vowels and a blank book to tell a tale, based on the book *Les Mystères de l’Alphabet*. The vowel characters are cartoons augmented within the live camera image, and the system lets the storyteller control the scenes.
 

@@ -251,12 +251,13 @@ footer{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:24px;align-items
 .p-meta{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));border-bottom:0}
 .p-cover{margin:0;aspect-ratio:16/8;border-bottom:var(--rule);overflow:hidden;background:color-mix(in srgb,var(--ink) 4%,var(--bg))}
 .p-cover img{display:block;width:100%;height:100%;object-fit:cover}
-.p-cover.contain img{object-fit:contain}
+.p-cover.contain img{object-fit:contain;padding:var(--pad)}
 .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto;border-bottom:0}
 .gallery figure{margin:0;aspect-ratio:4/3;overflow:hidden}
 .gallery figure img{display:block;width:100%;height:100%;object-fit:cover}
 .gallery figure:only-child{grid-column:1/-1;aspect-ratio:16/8}
-.video{aspect-ratio:16/9;border-bottom:var(--rule);display:block}
+.gallery figure:only-child img{object-position:50% 25%} /* wide crop: keep faces near the top in frame */
+.video{aspect-ratio:16/9;border-bottom:var(--rule);display:block;background:#000}
 .video iframe{width:100%;height:100%;border:0;display:block}
 
 .prose a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
@@ -344,3 +345,9 @@ footer{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:24px;align-items
 .scholar-link{padding:var(--pad);margin:0;text-align:right}
 /* Current positions (home and Research & Teaching): titles aligned at the top of the card */
 .courses.top .course h3{margin-top:0}
+/* Project page: highlighted output (e.g. a public framework to download) */
+.p-output .output-card{padding:var(--pad) var(--pad) calc(var(--pad)*2);max-width:40em}
+.output-card h3{font-size:clamp(24px,2.4vw,34px);font-weight:300;line-height:1.15;letter-spacing:-.01em}
+.output-card p{margin-top:12px;font-size:18px;line-height:1.45;color:var(--muted)}
+.btn{display:inline-block;margin-top:20px;padding:12px 18px;border:var(--rule);background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--bg);color:var(--ink);text-decoration:none}
