@@ -4,7 +4,7 @@ year: 2010
 type: design
 category: Interactive museography
 summary: An interactive journey for the Museum of the Catalan Institute of Paleontology, where visitors become scientists for a day.
-cover: /img/projects/avui-investigues-tu.png
+cover: /img/projects/avui-investigues-tu.jpg
 facts:
   - { label: Client, value: "Institut Català de Paleontologia (ICP)" }
   - { label: Studio, value: "Touché (co-founder)" }

@@ -4,7 +4,7 @@ year: 2013
 type: art
 category: Interactive installation
 summary: A site-specific participatory installation for the stairs of the Arts Santa Mònica museum, Barcelona.
-cover: /img/projects/lescala.png
+cover: /img/projects/lescala.jpg
 facts:
   - { label: Venue, value: "Arts Santa Mònica, Barcelona – exhibition From Here On" }
   - { label: Recognition, value: "Catalogued in the IV Arquia/Próxima award, 2014" }

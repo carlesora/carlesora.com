@@ -4,7 +4,7 @@ year: 2011
 type: art
 category: Electroacoustic opera · Live video
 summary: An electroacoustic opera in three pieces inspired by the landscapes of Barcelona, Genoa and Lisbon.
-cover: /img/projects/dos-ocells.png
+cover: /img/projects/dos-ocells.jpg
 facts:
   - { label: Premiere, value: "L’Auditori, Barcelona, 2011" }
   - { label: In collaboration with, value: "Goethe-Institut & ESMUC" }

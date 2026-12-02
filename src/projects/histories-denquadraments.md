@@ -4,7 +4,7 @@ year: 2007
 type: design
 category: Educational interactive
 summary: A game that explains the gesture of framing in photography and cinema, using paintings.
-cover: /img/projects/histories-enquadraments.png
+cover: /img/projects/histories-enquadraments.jpg
 facts:
   - { label: Client, value: "A bao a qu" }
   - { label: Used in, value: "Schools and high schools across Catalonia" }

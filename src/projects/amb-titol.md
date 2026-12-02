@@ -4,7 +4,7 @@ year: 2015
 type: design
 category: Interactive documentary
 summary: A webdoc about how university can be a life-changing experience, directed by Neus Ballús.
-cover: /img/projects/amb-titol.png
+cover: /img/projects/amb-titol.jpg
 facts:
   - { label: Role, value: "Concept, interactive design & digital storytelling advisor" }
   - { label: Director, value: Neus Ballús }

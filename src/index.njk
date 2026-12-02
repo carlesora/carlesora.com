@@ -5,9 +5,9 @@ title: Digital design, new narratives & creative tech
 ---
 {% import "macros.njk" as m %}
 <section>
-  {#- Generative background (see sora.css "Generative backgrounds"): on every visit sora.js picks one of the
-      variants in data-variants and places the circles at random. Remove variants from the list to leave them out. #}
-  <div class="bg b hero" data-gen data-variants="a b cbw d e f"><span class="c c1" aria-hidden="true"></span><span class="c c2" aria-hidden="true"></span>
+  {#- Generative background (see sora.js "Generative backgrounds"): on every visit one of the variants in
+      data-variants is picked and painted with circles at random. Remove variants from the list to leave them out. #}
+  <div class="bg b hero" data-gen data-variants="a b cbw d e f">
     <h1 class="title">Digital <em>design</em>,<br>new narratives<br>&amp; creative tech.</h1>
   </div>
   <p class="lede">Carles Sora-Domenjó is a researcher, new media artist and interactive designer exploring new forms of storytelling, performance and visual arts – where technology, audiovisual media and culture meet.</p>
@@ -63,9 +63,9 @@ title: Digital design, new narratives & creative tech
 <section id="teaching">
   <div class="sec-title"><h2>Research &amp; Teaching</h2><a class="caps" href="/teaching/">Research &amp; Teaching →</a></div>
   <div class="clip">
-    <div class="courses">
+    <div class="courses top">
       {%- for c in teaching.current | limit(3) %}
-      <div class="course"><span class="caps">Current</span><h3>{{ c.role }}</h3><p>{{ c.where }}</p></div>
+      <div class="course"><h3>{{ c.role }}</h3><p>{{ c.where }}</p></div>
       {%- endfor %}
     </div>
   </div>

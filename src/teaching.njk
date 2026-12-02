@@ -13,7 +13,7 @@ crumbs: [{ label: "Research & Teaching" }]
 <section>
   <div class="sec-title"><h2>Current positions</h2></div>
   <div class="clip">
-    <div class="courses">
+    <div class="courses top">
       {%- for c in teaching.current %}
       <div class="course{% if c.wide %} wide{% endif %}"><h3>{{ c.role }}</h3><p>{{ c.where }}{% if c.url %} <a class="ext" href="{{ c.url }}">Website ↗&#xFE0E;</a>{% endif %}</p>
         {%- if c.groups %}<dl class="review">{% for g in c.groups %}<dt class="caps">{{ g.label }}</dt><dd>{{ g.text }}{% if g.url %} <a class="ext" href="{{ g.url }}">Website ↗&#xFE0E;</a>{% endif %}</dd>{% endfor %}</dl>{% endif -%}

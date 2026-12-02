@@ -4,7 +4,7 @@ year: 2006
 type: design
 category: E-learning interactive
 summary: Modular online interactives on food and nutrition for student teachers.
-cover: /img/projects/alimentacio.png
+cover: /img/projects/alimentacio.jpg
 facts:
   - { label: Client, value: Universitat de Barcelona }
   - { label: Production, value: "Interactive Communication group, IUA – UPF" }

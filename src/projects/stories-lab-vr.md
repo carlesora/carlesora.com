@@ -4,7 +4,7 @@ year: 2017
 type: curation
 category: Exhibition curation
 summary: The first space for immersive digital narratives at the Kosmopolis literature festival, CCCB.
-cover: /img/projects/stories-lab-vr.png
+cover: /img/projects/stories-lab-vr.jpg
 facts:
   - { label: Role, value: "Commissioner & advisor" }
   - { label: Venue, value: "CCCB, Barcelona" }
