@@ -170,20 +170,4 @@ function mondrian(svg){
 document.querySelectorAll('svg[data-mondrian]').forEach(mondrian);
 document.querySelectorAll('[data-remondrian]').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('svg[data-mondrian]').forEach(mondrian)));
 
-// Logo mark (box next to the name, 56×72): one of the chosen line drawings, picked at random on every visit.
-// Numbers are the ones on the "Logo box" proposals board.
-const MARKS=[
-  [[0,44,56,44],[6,0,40,72]],                 // 02 Horizon (same as the favicon)
-  [[0,24,56,24],[28,24,28,72]],               // 05 T
-  [[16,0,16,72],[40,0,40,72]],                // 07 Two verticals
-  [[16,0,16,56],[16,56,56,56]],               // 09 L
-  [[0,0,28,72],[28,72,56,0]],                 // 11 V
-  [[0,72,28,32],[28,32,56,72]],               // 12 Roof
-  [[0,40,56,0],[0,72,56,32]],                 // 17 Parallels
-  [[36,0,36,72],[0,8,56,64]],                 // 19 Crossing
-  [[0,40,56,40],[0,0,28,40],[28,40,56,0]],    // 21 Valley
-  [[20,0,20,72],[0,52,56,52]],                // 22 Off-centre
-  [[0,0,56,36],[56,36,0,72]]                  // 23 Arrow
-];
-const mark=document.getElementById('mark');
-if(mark)mark.innerHTML=MARKS[Math.floor(Math.random()*MARKS.length)].map(([x1,y1,x2,y2])=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`).join('');
+// Logo mark (box next to the name): drawn by an inline script in base.njk, before the first paint.
