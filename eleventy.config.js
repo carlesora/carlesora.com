@@ -10,6 +10,19 @@ export default function (eleventyConfig) {
     return (this.page.outputPath || "").endsWith(".html") ? content.replaceAll("—", "–") : content;
   });
 
+  // Links to other websites (publications, projects, profiles…) open in a new tab.
+  // Applies to every page, including links written in Markdown; links inside the site are left alone.
+  const ownSite = /^https?:\/\/(www\.)?(carlesora\.com|carlesora\.github\.io)(\/|$)/i;
+  eleventyConfig.addTransform("external-links", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/<a\s[^>]*>/gi, (tag) => {
+      const href = (tag.match(/\shref="([^"]*)"/i) || [])[1] || "";
+      if (!/^https?:\/\//i.test(href) || ownSite.test(href) || /\starget=/i.test(tag)) return tag;
+      const rel = /\srel="/i.test(tag) ? "" : ' rel="noopener"';
+      return tag.replace(/>$/, ` target="_blank"${rel}>`);
+    });
+  });
+
   // Files copied as-is
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/img");
