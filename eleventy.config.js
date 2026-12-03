@@ -13,6 +13,7 @@ export default function (eleventyConfig) {
   // Files copied as-is
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/img");
+  eleventyConfig.addPassthroughCopy("src/favicon.ico");
 
   // ---------- Collections ----------
   // Projects: newest first (by "year" in each project's front matter)

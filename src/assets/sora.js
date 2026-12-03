@@ -11,14 +11,8 @@ document.querySelectorAll('.filters').forEach(group=>{
   if(d)d.click();
 });
 
-// Invert colours (B/W ↔ W/B)
-const r=document.documentElement;
-try{const t=localStorage.getItem('theme');if(t)r.dataset.theme=t}catch(e){}
-const tb=document.getElementById('theme');
-if(tb)tb.onclick=()=>{
-  const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
-  r.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}
-};
+// The colour switch was removed: forget any choice saved by earlier visits.
+try{localStorage.removeItem('theme')}catch(e){}
 
 // Home page only: highlight the nav item of the section in view
 const sections=document.querySelectorAll('body.home section[id]');
@@ -176,6 +170,20 @@ function mondrian(svg){
 document.querySelectorAll('svg[data-mondrian]').forEach(mondrian);
 document.querySelectorAll('[data-remondrian]').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('svg[data-mondrian]').forEach(mondrian)));
 
-// Logo mark (box next to the name): Mondrian layout (m2) drawn again on every visit.
+// Logo mark (box next to the name, 56×72): one of the chosen line drawings, picked at random on every visit.
+// Numbers are the ones on the "Logo box" proposals board.
+const MARKS=[
+  [[0,44,56,44],[6,0,40,72]],                 // 02 Horizon (same as the favicon)
+  [[0,24,56,24],[28,24,28,72]],               // 05 T
+  [[16,0,16,72],[40,0,40,72]],                // 07 Two verticals
+  [[16,0,16,56],[16,56,56,56]],               // 09 L
+  [[0,0,28,72],[28,72,56,0]],                 // 11 V
+  [[0,72,28,32],[28,32,56,72]],               // 12 Roof
+  [[0,40,56,0],[0,72,56,32]],                 // 17 Parallels
+  [[36,0,36,72],[0,8,56,64]],                 // 19 Crossing
+  [[0,40,56,40],[0,0,28,40],[28,40,56,0]],    // 21 Valley
+  [[20,0,20,72],[0,52,56,52]],                // 22 Off-centre
+  [[0,0,56,36],[56,36,0,72]]                  // 23 Arrow
+];
 const mark=document.getElementById('mark');
-if(mark){mark.dataset.mondrian='m2';mondrian(mark)}
+if(mark)mark.innerHTML=MARKS[Math.floor(Math.random()*MARKS.length)].map(([x1,y1,x2,y2])=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`).join('');

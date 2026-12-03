@@ -9,6 +9,9 @@
 <meta property="og:title" content="{{ (title or site.title) | striptags }}">
 <meta property="og:description" content="{{ (summary or site.description) | striptags }}">
 {% if cover %}<meta property="og:image" content="{{ site.url }}{{ cover }}">{% endif %}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
@@ -19,17 +22,13 @@
 <aside class="side">
   <div class="logo">
     <a href="/">{{ site.logoTop }}</a>
-    <div class="mark"><svg class="lines" id="mark" viewBox="0 0 40 72" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="72" x2="40" y2="0"/></svg></div>
+    <div class="mark"><svg class="lines" id="mark" viewBox="0 0 56 72" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="44" x2="56" y2="44"/><line x1="6" y1="0" x2="40" y2="72"/></svg></div>
   </div>
   <nav class="nav caps" aria-label="Main">
     {%- for item in site.nav %}
     <a href="{{ item.url }}" data-section="{{ item.key }}"{% if item.key == navKey %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
     {%- endfor %}
   </nav>
-  <div class="side-foot">
-    <span>{{ site.logoBottom }}</span>
-    <button id="theme" aria-label="Invert colours">◐</button>
-  </div>
 </aside>
 
 <div class="main" id="top">

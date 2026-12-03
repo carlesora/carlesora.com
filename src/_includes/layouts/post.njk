@@ -18,7 +18,7 @@ navKey: news
 {%- set next = collections.news | getNextCollectionItem(page) %}
 {% if prev or next %}
 <nav class="pager caps" aria-label="More news">
-  {% if prev %}<a href="{{ prev.url }}"><span>← Newer</span><span>{{ prev.data.title }}</span></a>{% else %}<span></span>{% endif %}
-  {% if next %}<a href="{{ next.url }}"><span>Older →</span><span>{{ next.data.title }}</span></a>{% endif %}
+  {% if prev %}<a href="{{ prev.url }}"><span>←</span><span>{{ prev.data.title }}</span></a>{% else %}<span></span>{% endif %}
+  {% if next %}<a href="{{ next.url }}"><span>→</span><span>{{ next.data.title }}</span></a>{% endif %}
 </nav>
 {% endif %}

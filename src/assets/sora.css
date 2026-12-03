@@ -4,6 +4,7 @@
   --font:"Inter Tight","Helvetica Neue",Arial,sans-serif;
   --rule:1px solid var(--line);
   --side:240px;          /* left column width */
+  --max:1440px;          /* widest the site gets on desktop */
   --cell:96px;           /* nav cell height */
   --pad:18px;
 }
@@ -27,17 +28,20 @@ svg.lines line{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-strok
 /* ===== Layout: fixed left column + content ===== */
 .side{position:fixed;inset:0 auto 0 0;width:var(--side);border-right:var(--rule);display:flex;flex-direction:column;background:var(--bg);z-index:5}
 .main{margin-left:var(--side)}
+/* Wide screens: the site stops growing at --max and sits centred, framed by a rule on each side */
+@media (min-width:1442px){
+  body{max-width:var(--max);margin:0 auto}
+  .side{left:calc(50% - var(--max) / 2);border-left:var(--rule)}
+  .main{border-right:var(--rule)}
+}
 
 .logo{height:72px;border-bottom:var(--rule);display:flex;align-items:stretch}
 .logo a{flex:1;display:flex;align-items:center;padding:0 var(--pad);font-size:21px;font-weight:300;letter-spacing:-.01em;line-height:1;white-space:nowrap}
-.logo .mark{width:40px;border-left:var(--rule)}
+.logo .mark{width:56px;border-left:var(--rule)}
 
 .nav a{display:block;height:var(--cell);border-bottom:var(--rule);padding:var(--pad)}
 .nav a.active,.nav a:hover{background:var(--ink);color:var(--bg);text-decoration:none}
 
-.side-foot{margin-top:auto;border-top:var(--rule);height:72px;display:flex;align-items:stretch}
-.side-foot span{flex:1;display:flex;align-items:center;padding:0 var(--pad);font-size:30px;line-height:1}
-.side-foot button{width:40px;border:0;border-left:var(--rule);background:none;color:var(--ink);font:inherit;cursor:pointer;font-size:18px}
 
 /* top strip aligned with logo */
 .strip{height:72px;border-bottom:var(--rule);display:flex;align-items:center;justify-content:flex-end;padding:0 var(--pad);gap:24px}
@@ -112,7 +116,6 @@ footer{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:24px;align-items
   .logo a{font-size:20px}
   .nav{display:flex;overflow-x:auto}
   .nav a{height:auto;border-bottom:0;border-right:var(--rule);padding:12px 16px;white-space:nowrap;font-size:13px}
-  .side-foot{display:none}
   .strip{display:none}
   .about,.projects,.courses{grid-template-columns:1fr}
   .about .text{border-right:0;border-bottom:var(--rule)}
