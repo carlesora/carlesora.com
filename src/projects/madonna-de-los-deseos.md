@@ -6,7 +6,6 @@ category: Interactive intervention
 summary: Visitors’ wishes, typed on a keyboard, projected onto a bronze Madonna by the artist Ana de Matos.
 cover: /img/projects/madonna.jpg
 facts:
-  - { label: Artist, value: Ana de Matos }
   - { label: Venue, value: "Capella de la Misericòrdia, Mallorca" }
   - { label: Technology, value: Processing }
 credits:

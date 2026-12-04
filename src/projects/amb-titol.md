@@ -7,7 +7,6 @@ summary: A webdoc about how university can be a life-changing experience, direct
 cover: /img/projects/amb-titol.jpg
 facts:
   - { label: Role, value: "Concept, interactive design & digital storytelling advisor" }
-  - { label: Director, value: Neus Ballús }
   - { label: Premiere, value: "CCCB, 25 November 2015" }
   - { label: Funding, value: "Winner of the CCMA (TV3) interactive documentary production call" }
 links:

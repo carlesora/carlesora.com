@@ -25,7 +25,7 @@
 <a class="project" href="{{ p.url }}" data-t="{{ p.data.type }}">
   {#- Cards with an image also carry the line drawing underneath: sora.js hides half of the images at random (not on the home page). #}
   <div class="ph img">
-    {{- lines(i) }}{% if p.data.cover %}<img src="{{ p.data.cover }}" alt="{{ p.data.title }}" loading="lazy">{% endif -%}
+    {{- lines(i) }}{% if p.data.thumb %}<img src="{{ p.data.thumb }}" alt="{{ p.data.title }}" loading="lazy">{% endif -%}
   </div>
   <div class="meta"><div><h3>{{ p.data.title | safe }}</h3><p class="cat">{{ p.data.category }}</p></div><span class="caps">{{ p.data.period or p.data.year }}</span></div>
 </a>

@@ -6,14 +6,12 @@ category: E-learning interactive
 summary: Modular online interactives on food and nutrition for student teachers.
 cover: /img/projects/alimentacio.jpg
 facts:
-  - { label: Client, value: Universitat de Barcelona }
-  - { label: Production, value: "Interactive Communication group, IUA – UPF" }
   - { label: Funding, value: "AGAUR (2006MQD00193)" }
 links:
   - { label: Website, url: "http://www.ub.edu/didactica_ciencies/mqd06/" }
 credits:
   - { role: Client, name: Universitat de Barcelona }
-  - { role: Production, name: "Grup de Comunicació Interactiva, UPF" }
+  - { role: Production, name: "Interactive Communication group, IUA – UPF" }
   - { role: Graphic design and web programming, name: Carles Sora }
 ---
 Modular online interactives for student teachers, made of text, animations, interactive exercises and links, structured in units, modules and content nodes. There are two didactic units: the first has four modules and twenty-four nodes, the second three modules and twenty-three nodes.

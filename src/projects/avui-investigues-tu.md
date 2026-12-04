@@ -7,11 +7,10 @@ summary: An interactive journey for the Museum of the Catalan Institute of Paleo
 cover: /img/projects/avui-investigues-tu.jpg
 video: { cat3: "3349350" }
 facts:
-  - { label: Client, value: "Institut Català de Paleontologia (ICP)" }
-  - { label: Studio, value: "Touché (co-founder)" }
   - { label: Role, value: Design of interactive media }
 credits:
-  - { role: Design and production, name: "Touché Projectes Culturals S.L." }
+  - { role: Client, name: "Institut Català de Paleontologia (ICP)" }
+  - { role: Design and production, name: "Touché Projectes Culturals S.L. (co-founded by Carles Sora)" }
   - { role: Design of interactive media, name: Carles Sora }
   - { role: Coding, name: "Felip Ladrón, Carles F. Fernández, Daniel Gallardo" }
 related:

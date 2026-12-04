@@ -8,9 +8,7 @@ cover: /img/projects/stories-lab-vr.jpg
 facts:
   - { label: Role, value: "Commissioner & advisor" }
   - { label: Venue, value: "CCCB, Barcelona" }
-  - { label: Production, value: "CCCB Lab – CCCB" }
 credits:
-  - { role: "Commissioner & advisor", name: Carles Sora }
   - { role: Production, name: "CCCB Lab – CCCB" }
 relatedTitle: Talks convened and moderated
 related:

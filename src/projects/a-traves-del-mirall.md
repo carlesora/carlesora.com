@@ -5,8 +5,6 @@ type: design
 category: Interactive device for an exhibition
 summary: An interactive self-portrait device for Joan Fontcuberta’s exhibition Through the Mirror.
 facts:
-  - { label: Artists, value: "Joan Fontcuberta & Ramon Parramon" }
-  - { label: Production, value: "ACVic. Arts Contemporànies" }
   - { label: Touring, value: "Departament de Cultura, 2012–13" }
   - { label: Technology, value: Processing }
 credits:

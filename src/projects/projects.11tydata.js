@@ -2,6 +2,7 @@
 // Images are picked up automatically from src/img/projects/ by file name:
 //   <slug>.jpg            → cover (slug = name of the .md file)
 //   <slug>-2.jpg, -3.jpg… → gallery
+//   <slug>-thumb.jpg      → image for the small cards only (optional; otherwise the cover is used)
 // jpg, jpeg, png and webp all work. "cover:" or "gallery:" in a project's front matter win.
 import { readdirSync } from "node:fs";
 
@@ -16,6 +17,15 @@ export default {
   eleventyComputed: {
     crumbs: (d) => [{ label: "Projects", url: "/projects/" }, { label: d.title }],
     cover: (d) => {
+      if (d.cover) return d.cover;
+      const f = files().find((f) => base(f) === d.page.fileSlug);
+      return f ? `/img/projects/${f}` : undefined;
+    },
+    // Image for the small cards (home and /projects/): <slug>-thumb.jpg if there is one, else the cover
+    thumb: (d) => {
+      if (d.thumb) return d.thumb;
+      const t = files().find((f) => base(f) === `${d.page.fileSlug}-thumb`);
+      if (t) return `/img/projects/${t}`;
       if (d.cover) return d.cover;
       const f = files().find((f) => base(f) === d.page.fileSlug);
       return f ? `/img/projects/${f}` : undefined;
