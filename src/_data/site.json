@@ -70,7 +70,7 @@
     ]
   },
   "contact": "contact@carlesora.com",
-  "noindex": true,
+  "noindex": false,
   "homeProjects": [
     "ai-music",
     "congres-videojocs-indie",
