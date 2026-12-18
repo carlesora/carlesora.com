@@ -170,4 +170,3 @@ function mondrian(svg){
 document.querySelectorAll('svg[data-mondrian]').forEach(mondrian);
 document.querySelectorAll('[data-remondrian]').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('svg[data-mondrian]').forEach(mondrian)));
 
-// Logo mark (box next to the name): drawn by an inline script in base.njk, before the first paint.

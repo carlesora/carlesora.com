@@ -31,7 +31,11 @@ title: Digital design, new narratives & creative tech
       <li><b>MSc Cognitive Systems &amp; Interactive Media, UPF</b><span>2009</span></li>
       <li><b>BSc Multimedia, UPC</b><span>2004</span></li>
       {%- if site.contact %}
-      <li class="contact"><b>Contact</b><span>{{ site.contact }}</span></li>
+      {#- Anti-spam: the address is never written in the HTML. The two halves are stored reversed and a
+          small script joins them into a mailto link; without JavaScript it reads "name at domain dot com". #}
+      {%- set em = site.contact.split("@") %}
+      <li class="contact"><b>Contact</b><span id="em" data-a="{{ em[0] | reverse }}" data-b="{{ em[1] | reverse }}">{{ em[0] }} at {{ em[1] | replace(".", " dot ") }}</span></li>
+      <script>(function(){var s=document.getElementById('em'),r=function(x){return x.split('').reverse().join('')},a=r(s.dataset.a)+'\u0040'+r(s.dataset.b),l=document.createElement('a');l.href='mail'+'to:'+a;l.textContent=a;s.textContent='';s.appendChild(l)})()</script>
       {%- endif %}
     </ul>
   </div>
